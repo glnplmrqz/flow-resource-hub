@@ -5,9 +5,11 @@ import DirectoryView from './components/DirectoryView';
 import CategoriesView from './components/CategoriesView';
 import AboutView from './components/AboutView';
 import Loader from './components/Loader';
+import ScrollToUp from './components/ScrollToUp';
 
 const CATEGORIES = [
   'All',
+  'Clips (Video & Audio)',
   'Colors & Fonts',
   'Icons, UI, & Templates',
   'Learning & Practice',
@@ -15,9 +17,45 @@ const CATEGORIES = [
   'Background Modification',
   'Dev Utilities',
   'Flowchart',
-];
+
+].sort((a, b) => {
+  if(a === 'All') {
+    return -1;
+  }else if(b === 'All') {
+    return 1;
+  }
+
+  return a.localeCompare(b); // Arrange it Alphabetically except the 'All'
+}); 
 
 const RESOURCES = [
+  {
+    id: 'myinstants',
+    name: 'myinstants',
+    url: 'https://www.myinstants.com',
+    domain: 'myinstants.com',
+    category: 'Clips (Video & Audio)',
+    description: 'Search your free audio clips.',
+  },
+
+  {
+    id: 'vlipsy',
+    name: 'vlipsy',
+    url: 'https://vlipsy.com',
+    domain: 'vlipsy.com',
+    category: 'Clips (Video & Audio)',
+    description: 'Search your free video clips.',
+  },
+
+  {
+    id: 'clip-cafe',
+    name: 'clip-cafe',
+    url: 'https://clip.cafe',
+    domain: 'clip.cafe',
+    category: 'Clips (Video & Audio)',
+    description: 'Search your favourite movie scene.',
+  },
+
   {
     id: '10015-tools',
     name: '10015 Tools',
@@ -450,7 +488,7 @@ const RESOURCES = [
     description: "Remove watermarks in seconds using an AI watermark remover while preserving the image quality to elevate your visuals."
   },
 
-];
+].sort((a, b) => a.name.localeCompare(b.name)); // Arrange Alphabetically
 
 export default function App() {
   const [searchQuery, setSearchQuery] = useState('');
@@ -511,16 +549,7 @@ export default function App() {
 
         <main className="container py-4 py-md-5 flex-grow-1">
           <Routes>
-           <Route
-              path="/about"
-              element={
-                <AboutView
-                  totalCount={RESOURCES.length}
-                  categoryCount={CATEGORIES.length - 1}
-                />
-              }
-            />
-
+            
             <Route
               path="/"
               element={
@@ -535,6 +564,7 @@ export default function App() {
                 />
               }
             />
+
             <Route
               path="/categories"
               element={
@@ -544,9 +574,20 @@ export default function App() {
                 />
               }
             />
-           
+
+            <Route
+              path="/about"
+              element={
+                <AboutView
+                  totalCount={RESOURCES.length}
+                  categoryCount={CATEGORIES.length - 1}
+                />
+              }
+            />
+
             <Route path="*" element={<Navigate to="/" replace />} />
           </Routes>
+          {location.pathname !== '/about' && <ScrollToUp/>}
         </main>
 
         <footer

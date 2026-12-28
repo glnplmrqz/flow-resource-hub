@@ -91,8 +91,16 @@ export default function DirectoryView({
 
       <div className="d-flex align-items-center justify-content-between mb-3">
         <p className="fh-results-count small mb-0">
-          Showing <strong className="fh-ink">{filtered.length}</strong> of{' '}
-          {resources.length} resources
+          {selectedCategory === 'All' && !searchQuery ? (
+            <>
+              <strong className='fh-ink'>{resources.length}</strong> Resources Available
+            </>
+          ) : (
+            <>
+              Showing <strong className="fh-ink">{filtered.length}</strong> of{' '}
+              {resources.length} resources
+            </>
+          )}
         </p>
         {(searchQuery || selectedCategory !== 'All') && (
           <button
