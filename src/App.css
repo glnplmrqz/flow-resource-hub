@@ -309,6 +309,7 @@ html, body {
   color: #5a6472;
   line-height: 1.5;
   width: 100%;
+  text-align: justify;
 }
 
 .fh-resource-footer {
