@@ -17,6 +17,7 @@ const CATEGORIES = [
   'Background Modification',
   'Dev Utilities',
   'Flowchart',
+  'Image to Text Converter',
 
 ].sort((a, b) => {
   if(a === 'All') {
@@ -45,6 +46,123 @@ const RESOURCES = [
     domain: 'vlipsy.com',
     category: 'Clips (Video & Audio)',
     description: 'Search your free video clips.',
+  },
+
+  {
+    id: 'Coding Game',
+    name: 'Coding Game',
+    url: 'https://www.codingame.com/start',
+    domain: 'www.codingame.com/start',
+    category: 'Learning & Practice',
+    description: 'Interactive game where you solve puzzles, navigate levels, or build AI bots by writing code or snapping logic blocks together',
+  },
+
+  {
+    id: 'Discover Researcher',
+    name: 'Discover Researcher',
+    url: 'https://discovery.researcher.life',
+    domain: 'discovery.researcher.life',
+    category: 'AI Tools',
+    description: 'Search papers, review literature, and get answers from research—all in one place.',
+  },
+
+  {
+    id: 'Scite',
+    name: 'Scite',
+    url: 'https://scite.ai',
+    domain: 'scite.ai',
+    category: 'AI Tools',
+    description: 'AI-powered academic research platform that helps you find papers, check whether later studies support or contradict them, and get literature-grounded answers. You can explore it directly on the Scite AI official site',
+  },
+
+  {
+    id: 'Grok',
+    name: 'Grok',
+    url: 'https://grok.com',
+    domain: 'grok.com',
+    category: 'AI Tools',
+    description: 'Grok is an AI assistant built by SpaceXSI. Chat, create images, write code, and get real-time answers from the web and X.',
+  },
+
+  {
+    id: 'SciSpace',
+    name: 'SciSpace',
+    url: 'https://scispace.com',
+    domain: 'scispace.com',
+    category: 'AI Tools',
+    description: 'SciSpace is the AI research assistant for academics. Run systematic literature reviews on 280M+ papers, and write papers with cited sources.',
+  },
+
+  {
+    id: 'IIElevenLabs',
+    name: 'IIElevenLabs',
+    url: 'https://elevenlabs.io',
+    domain: 'elevenlabs.io',
+    category: 'AI Tools',
+    description: 'Powering the best enterprises, creators, and developers. From ElevenAgents for customer experience, ElevenCreative for content creation, to the leading AI voice generator.',
+  },
+
+  {
+    id: 'Notion AI',
+    name: 'Notion AI',
+    url: 'https://app.notion.com',
+    domain: 'app.notion.com',
+    category: 'AI Tools',
+    description: 'Built-in workspace assistant and agent layer inside Notion that searches your docs and connected apps, drafts or edits content, builds databases, and automates multi-step workflows using your workspace context',
+  },
+  
+  {
+    id: 'Google Labs',
+    name: 'Google Labs',
+    url: 'https://labs.google',
+    domain: 'labs.google',
+    category: 'AI Tools',
+    description: "Google's hub for early-stage AI experiments, letting you test prototypes and share feedback before features graduate into everyday products.",
+  },
+
+  {
+    id: 'happycues',
+    name: 'happycues',
+    url: 'https://www.happyhues.co/',
+    domain: 'happycues.co',
+    category: 'Colors & Fonts',
+    description: 'Not sure what colors to use in your designs or where to use them? Happy Hues is a color palette inspiration site that acts as a real world example as to how the colors could be used in your design projects.',
+  },
+
+  {
+    id: 'imagetotext.info',
+    name: 'imagetotext.info',
+    url: 'https://www.imagetotext.info',
+    domain: 'imagetotext.info',
+    category: 'Image to Text Converter',
+    description: 'Convert Image to Text',
+  },
+
+  {
+    id: 'uicolors',
+    name: 'uicolors',
+    url: 'https://uicolors.app/generate/',
+    domain: 'https://uicolors.app/generate/',
+    category: 'Colors & Fonts',
+    description: 'Create and visualize Tailwind colors on all sorts of components and designs',
+  },
+
+   {
+    id: 'logo.dev',
+    name: 'logo.dev',
+    url: 'https://www.logo.dev/',
+    domain: 'https://www.logo.dev/',
+    category: 'Dev Utilities',
+    description: 'Finding a logo',
+  },
+
+  {
+    id: 'imagetotext.io',
+    name: 'imagetotext.io',
+    url: 'https://www.imagetotext.io',
+    domain: 'imagetotext.io',
+    category: 'Image to Text Converter',
+    description: 'Convert Image to Text',
   },
 
   {
@@ -246,6 +364,15 @@ const RESOURCES = [
   },
 
   {
+    id: 'coddytech',
+    name: 'coddytech',
+    url: 'https://coddy.tech/',
+    domain: 'coddy.tech',
+    category: 'Learning & Practice',
+    description: 'Learn to code for free',
+  },
+
+  {
     id: 'shape-divider',
     name: 'Shape Divider',
     url: 'https://www.shapedivider.app/',
@@ -279,6 +406,15 @@ const RESOURCES = [
     domain: 'site-shot.com',
     category: 'Dev Utilities',
     description: 'Capture full-page website screenshots directly from a URL.',
+  },
+
+  {
+    id: 'gamma',
+    name: 'gamma',
+    url: 'https://gamma.app',
+    domain: 'gamma.app',
+    category: 'AI Tools',
+    description: 'Web-based software platform that uses artificial intelligence to generate presentations, documents, webpages, and other visual content. The platform allows users to create structured layouts and draft text based on prompts or uploaded material.',
   },
 
   {
@@ -345,11 +481,38 @@ const RESOURCES = [
   },
 
   {
+    id: 'lovable.dev',
+    name: 'lovable.dev',
+    url: 'https://lovable.dev/',
+    domain: 'lovable.dev',
+    category: 'Dev Utilities',
+    description: "AI software creation platform that builds web apps, native iPhone/Android apps, and related assets (like presentations, images, and videos) from natural language prompts, complete with hosting, backend setup, and editable code.",
+  },
+
+  {
+    id: '21st.dev',
+    name: '21st.dev',
+    url: 'https://21st.dev',
+    domain: '21st.dev',
+    category: 'Dev Utilities',
+    description: "The Inspiration layer for AI Agents.",
+  },
+
+  {
+    id: 'reactsbits',
+    name: 'reactbits',
+    url: 'https://reactbits.dev',
+    domain: 'reactbits.dev',
+    category: 'Dev Utilities',
+    description: "Animated React components for memorable websites.",
+  },
+
+  {
     id: 'realfavicongenerator',
     name: 'RealFaviconGenerator',
     url: 'https://realfavicongenerator.net/',
     domain: 'realfavicongenerator.net',
-    category: 'Dev Utilities',
+    category: 'Icons, UI, & Templates',
     description: 'Generate cross-platform favicons and manifest icons for every device.',
   },
 
@@ -441,6 +604,15 @@ const RESOURCES = [
     domain: 'gemini.google.com/app',
     category: 'AI Tools',
     description: 'Google’s multimodal AI assistant and family of foundation models built to understand and generate text, code, images, audio, and video. Rather than existing solely as a standalone chatbot, Gemini serves as the core AI layer across Google Search, Android, Google Workspace, and developer platforms.',
+  },
+
+  {
+    id: 'transitions.dev',
+    name: 'transitions.dev',
+    url: 'https://transitions.dev/library.html',
+    domain: 'transitions.dev/library.html',
+    category: 'Dev Utilities',
+    description: 'AI agents for motion and UI craft, a component builder, a library of 66 crafted transitions, and a skill that fits your workflow.',
   },
 
   {
