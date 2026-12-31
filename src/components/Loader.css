@@ -7,6 +7,8 @@
   align-items: center;
   justify-content: center;
   background-color: #F8F9FA;
+  background-image: radial-gradient(#cbd5e1 1.5px, transparent 1.5px);
+  background-size: 28px 28px;
 }
 
 .fh-loader-container {

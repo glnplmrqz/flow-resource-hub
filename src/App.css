@@ -8,12 +8,12 @@ html, body {
   padding: 0;
   overflow-x: clip;
   background-color: #f8f9fa;
+  background-image: radial-gradient(#cbd5e1 1.5px, transparent 1.5px);
+  background-size: 28px 28px;
   color: #14181f;
   font-family: "Poppins", sans-serif;
   -webkit-font-smoothing: antialiased;
-  transition:
-    background-color 0.2s ease,
-    color 0.2s ease;
+  transition: background-color 0.2s ease, color 0.2s ease;
 }
 
 .fh-ink {
@@ -310,6 +310,11 @@ html, body {
   line-height: 1.5;
   width: 100%;
   text-align: justify;
+}
+
+.fh-footer {
+  background-color: #f8f9fa;
+  backdrop-filter: blur(8px);
 }
 
 .fh-resource-footer {
