@@ -121,6 +121,15 @@ const RESOURCES = [
   },
 
   {
+    id: 'coolors',
+    name: 'coolors',
+    url: 'https://coolors.co/',
+    domain: 'coolors.co',
+    category: 'Colors & Fonts',
+    description: 'The super fast color palettes generator!',
+  },
+
+  {
     id: 'happycues',
     name: 'happycues',
     url: 'https://www.happyhues.co/',
